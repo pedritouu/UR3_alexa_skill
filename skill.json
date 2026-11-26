@@ -3,24 +3,24 @@
     "apis": {
       "custom": {
         "endpoint": {
-          "uri": "arn:aws:lambda:eu-west-1:714843940690:function:26eb08b8-4f80-4005-8a25-566fd488713c:Release_0"
+          "uri": "arn:aws:lambda:eu-west-1:183036550693:function:047bb6e5-f51d-4520-8d52-b4bf20e22bb6:Release_0"
         },
         "interfaces": [],
         "locales": {},
         "regions": {
           "NA": {
             "endpoint": {
-              "uri": "arn:aws:lambda:us-east-1:714843940690:function:26eb08b8-4f80-4005-8a25-566fd488713c:Release_0"
+              "uri": "arn:aws:lambda:us-east-1:183036550693:function:047bb6e5-f51d-4520-8d52-b4bf20e22bb6:Release_0"
             }
           },
           "EU": {
             "endpoint": {
-              "uri": "arn:aws:lambda:eu-west-1:714843940690:function:26eb08b8-4f80-4005-8a25-566fd488713c:Release_0"
+              "uri": "arn:aws:lambda:eu-west-1:183036550693:function:047bb6e5-f51d-4520-8d52-b4bf20e22bb6:Release_0"
             }
           },
           "FE": {
             "endpoint": {
-              "uri": "arn:aws:lambda:us-west-2:714843940690:function:26eb08b8-4f80-4005-8a25-566fd488713c:Release_0"
+              "uri": "arn:aws:lambda:us-west-2:183036550693:function:047bb6e5-f51d-4520-8d52-b4bf20e22bb6:Release_0"
             }
           }
         }
@@ -32,7 +32,7 @@
       "isAvailableWorldwide": true,
       "locales": {
         "es-ES": {
-          "name": "UR3"
+          "name": "LS Prime Health"
         }
       },
       "testingInstructions": "Sample Testing Instructions."

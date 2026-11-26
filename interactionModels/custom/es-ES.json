@@ -19,23 +19,159 @@
           "samples": []
         },
         {
-          "slots": [],
-          "name": "HelloWorldIntent",
-          "samples": [
-            "hola",
-            "como estás",
-            "di hola mundo",
-            "di hola",
-            "hola mundo"
-          ]
-        },
-        {
           "name": "AMAZON.FallbackIntent",
           "samples": []
+        },
+        {
+          "slots": [
+            {
+              "name": "instruccion",
+              "type": "Instrucciones"
+            },
+            {
+              "name": "distancia",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "name": "RealizarMovimiento",
+          "samples": [
+            "pues {distancia} centímetros",
+            "{distancia} centímetros",
+            "{distancia}",
+            "{instruccion}",
+            "{instruccion} por favor",
+            "{instruccion} porfis",
+            "puedes {instruccion} ",
+            "podrías {instruccion}",
+            "necesito {instruccion}",
+            "manolo {instruccion}",
+            "manolo {instruccion} por favor",
+            "manolo {instruccion} porfis",
+            "mueve el brazo {instruccion}",
+            "mueve el brazo {distancia} centímetros {instruccion}",
+            "mueve el brazo {distancia} {instruccion}",
+            "mueve {distancia} centímetros {instruccion}",
+            "mueve {instruccion} {distancia} centímetros",
+            "muévete {distancia} centímetros {instruccion}",
+            "lleva el brazo {distancia} centímetros {instruccion}",
+            "{distancia} {instruccion}",
+            "{instruccion} {distancia} centímetros",
+            "{distancia} centímetros {instruccion}"
+          ]
         }
       ],
-      "types": [],
-      "invocationName": "change me"
+      "types": [
+        {
+          "values": [
+            {
+              "name": {
+                "synonyms": [
+                  "volver a tu posición inicial",
+                  "ir a la posición inicial",
+                  "vuelve a tu posición inicial",
+                  "inicio",
+                  "vuelve al inicio",
+                  "posición inicial"
+                ],
+                "value": "Ir a posición inicial"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "bajar el brazo",
+                  "brazo abajo",
+                  "suavecito para abajo",
+                  "bájalo",
+                  "tira pa abajo",
+                  "baja",
+                  "abajo",
+                  "baja el brazo"
+                ],
+                "value": "Bajar brazo"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "subir el brazo",
+                  "brazo arriba",
+                  "suavecito para arriba",
+                  "súbelo",
+                  "tira pa arriba",
+                  "arriba",
+                  "sube",
+                  "sube el brazo"
+                ],
+                "value": "Subir brazo"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "tirar pa la derecha",
+                  "tirar a la derecha",
+                  "moverte a la derecha",
+                  "muevete pa la derecha",
+                  "tira pa la derecha",
+                  "a la derecha",
+                  "mueve derecha",
+                  "muevete a la derecha",
+                  "derecha"
+                ],
+                "value": "Mover hacia la derecha"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "tirar pa la izquierda",
+                  "tirar a la izquierda",
+                  "moverte a la izquierda",
+                  "muevete pa la izquierda",
+                  "tira pa la izquierda",
+                  "a la izquierda",
+                  "mueve izquierda",
+                  "muevete a la izquierda",
+                  "izquierda"
+                ],
+                "value": "Mover hacia la izquierda"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "cerrar la pinza",
+                  "ciérrala",
+                  "cógelo",
+                  "agárralo",
+                  "coge",
+                  "agarra",
+                  "cierra pinza",
+                  "cierra la pinza"
+                ],
+                "value": "Cerrar pinza"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "abrir la pinza",
+                  "abre",
+                  "ábrela",
+                  "suéltalo",
+                  "suelta",
+                  "abre pinza",
+                  "abre la pinza"
+                ],
+                "value": "Abrir pinza"
+              }
+            }
+          ],
+          "name": "Instrucciones"
+        }
+      ],
+      "invocationName": "brazo medico"
     }
   }
 }
