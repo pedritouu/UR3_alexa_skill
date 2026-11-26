@@ -1,0 +1,105 @@
+{
+  "robot": "Manolo",
+  "seguridad": {
+    "distancia_minima_cm": 1,
+    "distancia_maxima_cm": 20
+  },
+  "mensajes": {
+    "no_entendido": [
+      "Esto no está en mi diccionario. Puedo abrir o cerrar la pinza, moverme a izquierda o derecha, subir, bajar o volver a la posición inicial.",
+      "Uy, eso no lo sé hacer. Soy un brazo, no un dios. Por ahora. Prueba con abrir la pinza, subir, bajar o moverme hacia un lado."
+    ],
+    "distancia_invalida": [
+      "Esa distancia no me cuadra. Dime un número a partir de uno.",
+      "Con esa distancia no me muevo ni yo. Dime cuántos centímetros, con un número a partir de uno, si puedes contar claro."
+    ],
+    "distancia_excesiva": [
+      "Por seguridad no me muevo más de {maximo} centímetros de golpe. Tienes un paciente abierto en la camilla por si no te habías dado cuenta",
+      "Bájale dos rayitas. Mi límite es de {maximo} centímetros por movimiento."
+    ]
+  },
+  "movimientos": [
+    {
+      "nombre": "Abrir pinza",
+      "tipo": "pinza",
+      "necesita_distancia": false,
+      "accion": "abrir_pinza",
+      "respuestas": [
+        "Abriendo pinza. Las manos estan sobrevaloradas.",
+        "Pinza abierta. Lista para lo que haga falta, doc."
+      ]
+    },
+    {
+      "nombre": "Cerrar pinza",
+      "tipo": "pinza",
+      "necesita_distancia": false,
+      "accion": "cerrar_pinza",
+      "respuestas": [
+        "Cerrando pinza. No será una mano, pero aprieta igual.",
+        "Pinza cerrada. Tu tranqui que de aquí no se escapa nada."
+      ]
+    },
+    {
+      "nombre": "Mover hacia la izquierda",
+      "tipo": "desplazamiento",
+      "necesita_distancia": true,
+      "accion": "mover",
+      "eje": "y",
+      "signo": -1,
+      "respuestas": [
+        "Voy. Moviendo {distancia} centímetros hacia la izquierda.",
+        "Tirando {distancia} centímetros a la izquierda."
+      ],
+      "pregunta_distancia": "Si me dices cuántos centímetros quieres que me mueva a la izquierda te lo agradecería un montón."
+    },
+    {
+      "nombre": "Mover hacia la derecha",
+      "tipo": "desplazamiento",
+      "necesita_distancia": true,
+      "accion": "mover",
+      "eje": "y",
+      "signo": 1,
+      "respuestas": [
+        "Voy. Moviendo {distancia} centímetros hacia la derecha.",
+        "Tirando {distancia} centímetros a la derecha."
+      ],
+      "pregunta_distancia": "Me encantaría pero no leo mentes ¿Cuántos centímetros quieres que me mueva hacia la derecha?"
+    },
+    {
+      "nombre": "Subir brazo",
+      "tipo": "desplazamiento",
+      "necesita_distancia": true,
+      "accion": "mover",
+      "eje": "z",
+      "signo": 1,
+      "respuestas": [
+        "Realizando movimiento. Subiendo {distancia} centímetros.",
+        "Subiendo {distancia} centímetros. Desde aquí arriba se ve todo el quirófano."
+      ],
+      "pregunta_distancia": "En mis tiempos se le decía al robot cuantos centimetros querías que subiera...yo solo digo"
+    },
+    {
+      "nombre": "Bajar brazo",
+      "tipo": "desplazamiento",
+      "necesita_distancia": true,
+      "accion": "mover",
+      "eje": "z",
+      "signo": -1,
+      "respuestas": [
+        "Realizando movimiento. Bajando {distancia} centímetros.",
+        "Bajando {distancia} centímetros, con cuidado, que aquí abajo hay un paciente."
+      ],
+      "pregunta_distancia": "Soy un robot, no un mentalista ¿Cuántos centímetros quieres que baje?"
+    },
+    {
+      "nombre": "Ir a posición inicial",
+      "tipo": "posicion",
+      "necesita_distancia": false,
+      "accion": "ir_a_inicio",
+      "respuestas": [
+        "Volviendo a la posición inicial. Porfin",
+        "De vuelta a casa. ¿Puedo volver a dormir, o seguimos salvando vidas?"
+      ]
+    }
+  ]
+}
